@@ -15,6 +15,6 @@ A lightweight, zero-dependency Python CLI tool for analyzing personal spending f
 ## Project Structure
 ```text
 expense-analyzer/
-├── expense_analyzer.py
+├── data.py
 ├── expenses.csv          # Optional: your own data
 └── README.md
